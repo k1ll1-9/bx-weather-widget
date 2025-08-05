@@ -1,0 +1,24 @@
+.weather-body {
+    display: flex;
+    justify-content: center;
+}
+
+.weather-image img {
+    width: 50px;
+    height: 50px;
+}
+
+.weather-image,
+.weather-temperature {
+    margin-right: 10px;
+}
+
+.weather-condition{
+    font-size: 1.2em;
+}
+.weather-temperature {
+    font-size: 1.6em;
+}
+.weather-temperature p{
+    line-height: 8px;
+}
